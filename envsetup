@@ -1,0 +1,15 @@
+#!/bin/bash
+sudo apt update
+sudo apt install python3-venv python3-pip
+python -m venv --without-pip venv
+#manually install pip
+source venv/bin/activate
+curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
+python get-pip.py
+
+source venv/bin/activate\n
+pip install -r requirements.txt
+pip install nltk
+pip install scikit-learn
+pip install tensorboard
+pip install matplotlib

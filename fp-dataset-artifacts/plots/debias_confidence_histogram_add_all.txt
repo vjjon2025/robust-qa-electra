@@ -1,0 +1,13 @@
+
+BEGIN:===bincounts (10 bins from 0.0 to 1.0) ===
+Bin 01  [0.00 0.10]:  right=15,  wrong=59
+Bin 02  [0.10 0.20]:  right=47,  wrong=144
+Bin 03  [0.20 0.30]:  right=147,  wrong=216
+Bin 04  [0.30 0.40]:  right=154,  wrong=203
+Bin 05  [0.40 0.50]:  right=159,  wrong=180
+Bin 06  [0.50 0.60]:  right=208,  wrong=145
+Bin 07  [0.60 0.70]:  right=203,  wrong=125
+Bin 08  [0.70 0.80]:  right=192,  wrong=117
+Bin 09  [0.80 0.90]:  right=249,  wrong=123
+Bin 10  [0.90 1.00]:  right=552,  wrong=322
+END:===bincounts (10 bins from 0.0 to 1.0) ===
